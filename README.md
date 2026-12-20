@@ -1,3 +1,3 @@
-# Santa (Mikolaj) demo
+# Santa slot demo
 
-Animation viewer for the Santa character (Spine 4.2 web runtime): thirteen animations and the separate pieces. Static site: index.html loads the character from data/santa.js.
+Animation viewer for the Christmas slot (Spine 4.2 web runtime): Santa, the elf and five win boards. Static site: index.html loads one bundle per element from data/.
